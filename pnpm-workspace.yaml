@@ -1,2 +1,6 @@
 minimumReleaseAgeExclude:
-  - eslint@10.14.0
+  - eslint
+  - "@eslint/js"
+  - eslint-plugin-n
+  - globals
+  - "@stylistic/eslint-plugin"
